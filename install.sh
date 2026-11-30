@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -Eeuo pipefail
 
-REPOSITORY="adybag14-cyber/termux-python"
+REPOSITORY="rdxsurajgamer1-alt/termux-python"
 INDEX_URL="https://github.com/${REPOSITORY}/releases/latest/download/release-index.tsv"
 
 usage() {
